@@ -1,5 +1,4 @@
 🇺🇸🇬🇧[English](#step-form)
-
 # Formulário em etapas
 
 ![Imagem do Projeto](./images/projeto.png)
@@ -83,7 +82,6 @@ O macro defineModel() utilizado no projeto foi uma adição do vue 3.4. Ele agre
 
 ---
 🇧🇷🇵🇹[Português](#formulário-em-etapas) 
-
 # Step Form
 
 ![Project Image](./images/projeto.png)
