@@ -1,4 +1,4 @@
-[Portuguese](#formulário-em-etapas) | [English](#step-form)
+🇧🇷🇵🇹[Português](#formulário-em-etapas) | 🇺🇸🇬🇧[English](#step-form)
 
 # Formulário em etapas
 
