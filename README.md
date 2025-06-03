@@ -1,4 +1,4 @@
-🇧🇷🇵🇹[Português](#formulário-em-etapas) | 🇺🇸🇬🇧[English](#step-form)
+🇺🇸🇬🇧[English](#step-form)
 
 # Formulário em etapas
 
@@ -82,6 +82,7 @@ O macro defineModel() utilizado no projeto foi uma adição do vue 3.4. Ele agre
 - https://vuejs.org/guide/components/v-model.html
 
 ---
+🇧🇷🇵🇹[Português](#formulário-em-etapas) 
 
 # Step Form
 
